@@ -4,3 +4,5 @@
 {"at": "2026-09-08T21:02:03+00:00", "brand": "movewell", "container_id": "18105082606973950", "key": "movewell:stories:1c51122f8348", "media_id": "17879226468623989", "media_type": "STORIES", "status": "published", "video": "story.mp4"}
 {"at": "2026-09-09T16:40:01+00:00", "backend": "r2", "brand": "movewell", "container_id": "18105305593973950", "key": "movewell:reels:5e044e9438e3", "media_type": "REELS", "status": "container", "video": "movewell-two-person-comparison-reel.mp4"}
 {"at": "2026-09-09T16:40:36+00:00", "brand": "movewell", "container_id": "18105305593973950", "key": "movewell:reels:5e044e9438e3", "media_id": "18115594586089614", "media_type": "REELS", "status": "published", "video": "movewell-two-person-comparison-reel.mp4"}
+{"at": "2026-12-03T09:50:50+00:00", "brand": "movewell", "key": "movewell:reels:182e3c968163", "media_type": "REELS", "reason": "could not reach 17841471445654963: gaierror", "status": "failed"}
+{"at": "2026-12-03T09:50:51+00:00", "brand": "movewell", "key": "movewell:stories:182e3c968163", "media_type": "STORIES", "reason": "could not reach 17841471445654963: gaierror", "status": "failed"}
